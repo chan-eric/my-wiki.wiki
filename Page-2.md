@@ -30,7 +30,9 @@ Interviewer asked some questions on Java Collections Framework, then asked to do
 
 Print a binary tree by levels of depth
    7
+
   5 8
+
 2 6 9
 
  (it's pretty easy when you think calmly, but at the time I was stressed because screen on my laptop suddenly flipped upside down - it's a new Windows feature, on Ctrl-Shift-Arrow Down) and I did not know how to put it back at the time, so even though the interviewer offered me an option to write my code on paper, I did not solve the question. Alas! But later wrote to the HR who scheduled my interviews, and asked for another chance because of this "accident", and they kindly gave me another chance in 2 weeks.
