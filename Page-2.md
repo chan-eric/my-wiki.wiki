@@ -29,6 +29,7 @@ Second phone interview:
 Interviewer asked some questions on Java Collections Framework, then asked to do a coding exercise:
 
 Print a binary tree by levels of depth
+
    7
 
   5 8
