@@ -14,3 +14,6 @@ https://stackoverflow.com/questions/1065433/what-is-dynamic-programming
 divide and conquerer 
 
 https://www.quora.com/topic/Amazon-Interview-Questions
+
+most visited 3 page sequence
+https://stackoverflow.com/questions/2991480/most-frequent-3-page-sequence-in-a-weblog
