@@ -6,7 +6,7 @@ backtracking
 
 Post-order traversal and its use case 
 
-binary tree/BST insert, rotate
+binary tree/BST insert, rotate, delete
 
 dynamic programming - https://www.topcoder.com/community/data-science/data-science-tutorials/dynamic-programming-from-novice-to-advanced/
 https://stackoverflow.com/questions/1065433/what-is-dynamic-programming
