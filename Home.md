@@ -1,5 +1,5 @@
-Welcome to the nozama wiki!
 
+api, model, domain, service, repo, business delegate layering
 
 235 - 40 - 18
 
