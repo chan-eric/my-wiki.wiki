@@ -17,3 +17,6 @@ https://www.quora.com/topic/Amazon-Interview-Questions
 
 most visited 3 page sequence
 https://stackoverflow.com/questions/2991480/most-frequent-3-page-sequence-in-a-weblog
+
+k'th smallest elements
+https://codereview.stackexchange.com/questions/96216/kth-smallest-element-in-min-heap
