@@ -2,6 +2,8 @@ http://www.codingpedia.org/ama/how-to-prepare-the-macbook-pro-for-java-developme
 
 https://dtflaneur.wordpress.com/2015/10/02/installing-hadoop-on-mac-osx-el-capitan/
 
+https://amodernstory.com/2014/09/23/installing-hadoop-on-mac-osx-yosemite/
+
 api, model, domain, service, repo, business delegate layering
 
 235 - 40 - 18
