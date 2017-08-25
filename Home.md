@@ -4,19 +4,3 @@ http://www.codingpedia.org/ama/how-to-prepare-the-macbook-pro-for-java-developme
 
 api, model, domain, service, repo, business delegate layering
 
-235 - 40 - 18
-
-245 - 35 - 18
-
-245 - 40 - 18 
-
-
-https://www.glassdoor.ca/Interview/Amazon-Software-Development-Engineer-Interview-Questions-EI_IE6036.0,6_KO7,36.htm
-
-https://stackoverflow.com/questions/16630823/binary-tree-insert-algorithm
-
-https://stackoverflow.com/questions/26967139/depth-first-search-on-a-binary-tree
-
-https://stackoverflow.com/questions/5262308/how-do-implement-a-breadth-first-traversal
-
-https://www.quora.com/Which-is-faster-implement-Depth-First-Search-using-recursive-function-calls-or-using-a-stack
